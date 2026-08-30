@@ -39,5 +39,5 @@ This project uses an Arduino, phototransistor, and piezo element to show the cha
 
 A video showing how the exposure to different levels of the light-based theremin can be seen here.
 
-[Watch the project demonstration](.)
+[Watch the project demonstration](./Arduino_Light_Noisemaker_demo.mp4)
 
